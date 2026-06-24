@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Abdullah Farooq - BS AI student learning Python, Data, and AI. Building projects and sharing my learning journey." />
+  <meta name="theme-color" content="#1a56db" />
+  <title>Muhammad Abdullah Farooq — AI & Python Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Prevent theme flash before page renders -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+    })();
+  </script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <span class="nav-name">Muhammad Abdullah Farooq</span>
+      <div class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#links" class="nav-link">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="home" class="section section--hero">
+      <div class="hero-content">
+        <div class="hero-badge">Welcome to my portfolio</div>
+        <h1 class="hero-title">Building AI & Python Solutions</h1>
+        <p class="hero-tagline">I'm a BS Artificial Intelligence student passionate about Python, Machine Learning, and solving real problems through code.</p>
+        <p class="hero-sub">Currently learning • Building projects • Sharing insights</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#links" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-animation">
+        <div class="code-block">&lt;Code /&gt;</div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <p class="section-subtitle">My journey into AI and programming</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card fade-in-up">
+          <div class="card-icon">📚</div>
+          <h3>Currently Learning</h3>
+          <p>First-year BS AI student at university, focusing on fundamentals of Python, data structures, and algorithmic thinking.</p>
+        </div>
+        <div class="about-card fade-in-up" style="animation-delay: 0.1s">
+          <div class="card-icon">💡</div>
+          <h3>Philosophy</h3>
+          <p>I believe in understanding concepts deeply before moving on. Quality over speed. Every project is a learning opportunity.</p>
+        </div>
+        <div class="about-card fade-in-up" style="animation-delay: 0.2s">
+          <div class="card-icon">🚀</div>
+          <h3>Building in Public</h3>
+          <p>This portfolio documents my progress. No filters, no polishing — just honest work and real learning experiences.</p>
+        </div>
+      </div>
+      <p class="about-full-text">
+        I'm based in Karachi and passionate about AI, data science, and how technology can solve real-world problems. My background is in understanding how things work under the hood, and I'm committed to building a strong foundation in computer science fundamentals.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <h2>Technical Skills</h2>
+        <p class="section-subtitle">Tools and technologies I work with</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Python</span>
+            <span class="skill-level level-advanced">Advanced</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" style="width: 80%"></div>
+          </div>
+          <p class="skill-desc">Data structures, OOP, scripting, automation</p>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Web Development</span>
+            <span class="skill-level level-intermediate">Intermediate</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" style="width: 65%"></div>
+          </div>
+          <p class="skill-desc">HTML, CSS, JavaScript, responsive design</p>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Data & SQL</span>
+            <span class="skill-level level-beginner">Learning</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" style="width: 45%"></div>
+          </div>
+          <p class="skill-desc">Data analysis, SQL queries, databases</p>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">AI & Machine Learning</span>
+            <span class="skill-level level-beginner">Learning</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-progress" style="width: 40%"></div>
+          </div>
+          <p class="skill-desc">ML fundamentals, algorithms, neural networks</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
+        <p class="section-subtitle">Work that demonstrates my learning and skills</p>
+      </div>
+
+      <div class="project-list">
+
+        <div class="project-card fade-in-up">
+          <div class="project-badge">Python</div>
+          <h3 class="project-title">Python Mini Scripts Collection</h3>
+          <p class="project-desc">
+            A collection of practical Python scripts built during my learning journey. Includes calculators, number guessing games, contact book manager, and string manipulation exercises. Great for understanding Python fundamentals and basic algorithms.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Algorithms</span>
+            <span class="tech-tag">Data Structures</span>
+          </div>
+          <a href="https://github.com/osaid400" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
+        </div>
+
+        <div class="project-card fade-in-up" style="animation-delay: 0.1s">
+          <div class="project-badge">Full Stack</div>
+          <h3 class="project-title">Advanced Portfolio Website</h3>
+          <p class="project-desc">
+            Modern, responsive portfolio website with smooth animations, dark mode support, and professional design. Built with HTML5, CSS3, and vanilla JavaScript. Showcasing clean code and attention to UI/UX details.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <a href="https://github.com/osaid400" target="_blank" rel="noopener" class="project-link">View on GitHub ↗</a>
+        </div>
+
+        <div class="project-card fade-in-up" style="animation-delay: 0.2s">
+          <div class="project-badge">Coming Soon</div>
+          <h3 class="project-title">Machine Learning Project</h3>
+          <p class="project-desc">
+            Building my foundation in ML fundamentals. Working on implementing algorithms from scratch, understanding neural networks, and exploring real-world datasets. More details coming soon!
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">TensorFlow</span>
+            <span class="tech-tag">Data Analysis</span>
+          </div>
+          <a href="#" class="project-link disabled">Coming Soon</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Links -->
+    <section id="links" class="section">
+      <div class="section-header">
+        <h2>Connect with Me</h2>
+        <p class="section-subtitle">Let's collaborate or chat about AI and programming</p>
+      </div>
+      <div class="contact-grid">
+        <a href="https://github.com/osaid400" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon">🐙</div>
+          <h3>GitHub</h3>
+          <p>Check out my projects and contributions</p>
+        </a>
+        <a href="https://linkedin.com/in/muhammadabdullahfarooq" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <p>Connect with me professionally</p>
+        </a>
+        <a href="mailto:abdullahfarooq400@gmail.com" class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <h3>Email</h3>
+          <p>Direct message anytime</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Learning Log -->
+    <section id="learning" class="section">
+      <div class="section-header">
+        <h2>Learning Timeline</h2>
+        <p class="section-subtitle">My journey and milestones</p>
+      </div>
+
+              <div class="timeline-item fade-in-up" style="animation-delay: 0.1s">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">May 2026 - June 2026</span>
+            <h3>Python Fundamentals Mastery</h3>
+            <p>Completed loops, functions, data structures, and object-oriented programming concepts.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in-up" style="animation-delay: 0.2s">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">June 2026</span>
+            <h3>Web Development & Portfolio</h3>
+            <p>Built this portfolio, learning HTML, CSS, JavaScript, and modern web design practices.</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in-up" style="animation-delay: 0.3s">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">June 2026 - Current</span>
+            <h3>Data & Machine Learning</h3>
+            <p>Currently exploring pandas, NumPy, data visualization, and ML algorithms.</p>
+          </div>
+        </div>
+      </div>
+            <div class="timeline">
+        <div class="timeline-item fade-in-up">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">August 2026</span>
+            <h3>Started BS AI Program</h3>
+            <p>Began university journey focusing on AI fundamentals, Python basics, and programming logic.</p>
+          </div>
+        </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p class="footer-text">Built with 💻 by Abdullah • Karachi, Pakistan</p>
+      <p class="footer-tech">HTML • CSS • JavaScript • ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
